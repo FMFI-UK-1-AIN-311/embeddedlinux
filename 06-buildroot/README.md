@@ -34,9 +34,9 @@ List all defconfigs that buildroot knows and filter the raspbery pi ones
 
     make list-defconfigs | grep raspberry
 
-We'll select ~`raspberrypi0w_defconfig`~ `raspberrypizero2w_defconfig`:
+We'll select `raspberrypi0w_defconfig` (or maybe `raspberrypizero2w_defconfig`):
 
-    make raspberrypizero2w_defconfig
+    make raspberrypi0w_defconfig
 
 
 By default `buildroot` will compile it's own toolchain, but that would take a log of time.
