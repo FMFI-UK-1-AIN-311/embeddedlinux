@@ -24,7 +24,7 @@ run it:
 
 Clone the repository
 
-    git clone git://git.buildroot.net/buildroot
+    git clone https://gitlab.com/buildroot.org/buildroot.git
 
 Change to the directory
 
